@@ -14,7 +14,7 @@ int main()
     }
     else
     {
-        fputs("HELLOOO I AM NITESH....",fp);
+        fputs("HELLOOO I AM DARSHAN....",fp);
         
         fclose(fp);
     }   
@@ -32,4 +32,5 @@ int main()
     }
     fclose(fp);
 }
+
     
